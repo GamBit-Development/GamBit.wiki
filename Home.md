@@ -1,4 +1,4 @@
-# Welcome to the GamBit wiki!
+# Welcome to the GamBit wiki! (Not Finished)
 
 Here, you will see how to:
 * Setup the bot for your server
